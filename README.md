@@ -5,7 +5,7 @@
 纯 Python3 实现，全架构通用（x86_64 / ARM64 / LoongArch64）。
 
 **版本**: 3.8.1
-![简易扫描仪界面](./assets/view.jpg)
+![简易扫描仪界面](./assets/view1.jpg)(./assets/view1.jpg)
 ## 快速命令参考
 
 | 操作 | 命令 |
